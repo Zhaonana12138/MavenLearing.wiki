@@ -93,6 +93,27 @@ MavenProjectRoot(项目根目录)
            <!--version指的是版本，这里使用的是Maven的快照版本-->
            <version>SNAPSHOT-0.0.1</version>
           </project>
+## 4.3 pom.xml文件的节点元素说明：
+
+`<project>`　　　　　　　pom文件的顶级节点
+
+`<modelVersion>`　　　　object model版本，对Maven2和Maven3来说，只能是4.0.0　
+
+`<groupId>`　　　　　　　项目创建组织的标识符，一般是域名的倒写
+
+`<artifactId>`　　　　　 定义了项目在所属组织的标识符下的唯一标识，一个组织下可以有多个项目
+
+`<version>`　　　　　  　当前项目的版本，SNAPSHOT，表示是快照版本，在开发中
+
+`<packaging>`　　　　    打包的方式，有jar、war、ear等
+
+`<name>`　　　　　　　   项目的名称
+
+`<url>`　　　　　　　　  项目的地址
+
+`<properties>`　　　　  属性配置，比如：<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+`<dependencies>`　　    构建项目依赖的jar
 
 # 五、修改从Maven中心仓库下载到本地的jar包的默认存储位置
 
